@@ -1,4 +1,4 @@
-# Directions — Polyglot-MindForge
+# Directions — ai-language-translator
 
 ## What this is
 Multilingual AI forge: translate, localize tone, and produce a glossary for any text blob or file.

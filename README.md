@@ -1,4 +1,4 @@
-# Polyglot-MindForge
+# ai-language-translator
 
 Multilingual translation + tone localization agent.
 
